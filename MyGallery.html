@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Gallery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body background="PicBack18.jpg">
+
+<h1 style="color:#ffffff; background-color:#522994;">
+<center>MY GALLERY!</center>
+</h1>
+
+<style>
+
+body {
+  font-family: Comic Sans MS;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  vertical-align: middle;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+}
+
+.mySlides {
+  display: none;
+}
+
+.mySlides img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+}
+
+.column {
+  float: left;
+  width: 16.66%;
+}
+
+.column img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+}
+
+.cursor {
+  cursor: pointer;
+}
+
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 40%;
+  width: auto;
+  padding: 16px;
+  margin-top: -50px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  user-select: none;
+}
+
+.next {
+  right: 0;
+}
+
+.prev:hover,
+.next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+.numbertext {
+  color: white;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+.caption-container {
+  text-align: center;
+  background-color: #222;
+  padding: 10px;
+  color: white;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.demo {
+  opacity: 0.6;
+}
+
+.active,
+.demo:hover {
+  opacity: 1;
+}
+
+</style>
+
+<div class="container">
+  <div class="mySlides">
+    <div class="numbertext">1 / 6</div>
+    <img src="MyPic2.jpg">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">2 / 6</div>
+    <img src="MyPic3.jpg">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">3 / 6</div>
+    <img src="MyPic4.jpg">
+  </div>
+    
+  <div class="mySlides">
+    <div class="numbertext">4 / 6</div>
+    <img src="MyPic5.jpg">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">5 / 6</div>
+    <img src="MyPic6.jpg">
+  </div>
+    
+  <div class="mySlides">
+    <div class="numbertext">6 / 6</div>
+    <img src="MyPic7.jpg">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">7 / 7</div>
+    <img src="MyPic8.jpg">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">8 / 8</div>
+    <img src="MyPic9.jpg">
+  </div>
+    
+  <div class="mySlides">
+    <div class="numbertext">9 / 9</div>
+    <img src="MyPic10.jpg">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">10 / 10</div>
+    <img src="MyPic11.jpg">
+  </div>
+    
+  <div class="mySlides">
+    <div class="numbertext">11 / 11</div>
+    <img src="MyPic12.jpg">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">12 / 12</div>
+    <img src="MyPic13.jpg">
+  </div>
+ 
+  <a class="prev" onclick="plusSlides(-1)">❮</a>
+  <a class="next" onclick="plusSlides(1)">❯</a>
+
+  <div class="caption-container">
+    <p id="caption"></p>
+  </div>
+
+  <div class="row">
+    <div class="column">
+      <img class="demo cursor" src="MyPic2.jpg" style="width:100%" onclick="currentSlide(1)" alt="VR Adventure: First Experience in Johor">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="MyPic3.jpg" style="width:100%" onclick="currentSlide(2)" alt="Three Smiles, One Reflection">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="MyPic4.jpg" style="width:100%" onclick="currentSlide(3)" alt="Making My First Kedah Memory">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="MyPic5.jpg" style="width:100%" onclick="currentSlide(4)" alt="We Found Each other at UiTM Kedah">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="MyPic6.jpg" style="width:100%" onclick="currentSlide(5)" alt="The Magic of the Stage">
+    </div>    
+    <div class="column">
+      <img class="demo cursor" src="MyPic7.jpg" style="width:100%" onclick="currentSlide(6)" alt="One Race, Five Smiles">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="MyPic8.jpg" style="width:100%" onclick="currentSlide(7)" alt="Moments with the PBSM Family">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="MyPic9.jpg" style="width:100%" onclick="currentSlide(8)" alt="Factory Days, Shared Memories">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="MyPic10.jpg" style="width:100%" onclick="currentSlide(9)" alt="Different Age, Same Height, Same Love">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="MyPic11.jpg" style="width:100%" onclick="currentSlide(10)" alt="Best Friends for Almost a Decade">
+    </div>    
+    <div class="column">
+      <img class="demo cursor" src="MyPic12.jpg" style="width:100%" onclick="currentSlide(11)" alt="Time Passed, Friendship Stayed">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="MyPic13.jpg" style="width:100%" onclick="currentSlide(12)" alt="Same Friendship, New Chapter for Her">
+    </div>
+  </div>
+</div>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("demo");
+  let captionText = document.getElementById("caption");
+  if (n > slides.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";
+  dots[slideIndex-1].className += " active";
+  captionText.innerHTML = dots[slideIndex-1].alt;
+}
+</script>
+
+<footer style="text-align:center; padding:10px;">
+&#169;2026 Auni| created for IML470 assignment
+</footer>
+</body>
+</html>
+
